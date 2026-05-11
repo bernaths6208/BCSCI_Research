@@ -1,0 +1,12 @@
+TRAIN_DAYS = (
+    list(range(0,    366))  +  # 2000
+    list(range(366,  731))  +  # 2001
+    list(range(731,  1096)) +  # 2002
+    list(range(1096, 1461)) +  # 2003
+    list(range(2192, 2557))    # 2006
+)
+TEST_DAYS  = (
+    list(range(2557, 2922)) +  # 2007
+    list(range(2922, 3288)) +  # 2008
+    list(range(3288, 3651))    # 2009
+)
